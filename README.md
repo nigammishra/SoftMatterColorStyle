@@ -13,13 +13,13 @@ The project focuses on creating an elegant visual experience through modern CSS 
 <p align="center">
   <img src="./assets/soft-matter-preview.png"
        alt="TokenForge Website Preview"
-       width="33%">
+       width="50%">
   <img src="./assets/soft-matter-preview1.png"
        alt="TokenForge Website Preview"
-       width="33%">
+       width="50%">
   <img src="./assets/soft-matter-preview2.png"
        alt="TokenForge Website Preview"
-       width="33%">
+       width="50%">
 </p>
 
 *An interactive floral sculpture with customizable colors, softness, and motion.*

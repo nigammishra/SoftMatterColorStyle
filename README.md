@@ -136,3 +136,7 @@ Browsers without support for CSS `corner-shape: superellipse()` retain a rounded
 ⭐ If you like this project, consider giving the repository a star!
 
 **Made with creativity, CSS, and JavaScript.**
+
+<p align="center">
+  <b>Made with ❤️ by Nigam Mishra</b>
+</p>
